@@ -62,4 +62,6 @@ Với file mẫu, AI đọc được 23 giây phỏng vấn có cả hình và t
 
 ## Thứ tự triển khai
 
+Phương án desktop và cách kiểm chứng khả năng phát, tua footage được ghi trong [ADR-0001](adr/0001-desktop-playback.md). Team chốt stack sau khi thử trên footage 4K thật.
+
 Làm F01–F03 để kiểm chứng trải nghiệm xem và ghi ngay trên footage thật. Tiếp theo làm F04, F05 và F07 để kiểm chứng bàn giao trọn vòng trên máy thứ hai. Chạy pilot với biên tập và editor trước khi quyết định đầu tư vào đề xuất theo brief, proxy hoặc xuất clip giữ.
